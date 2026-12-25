@@ -25,10 +25,10 @@
 <li>
 <b>Hobbys:</b> Tech Stuff, Graphic Design, Web Development, 3d modeling in a blender
 </li>
-<br><br><br>
+<br><br><br><br>
 </div>
 <div>
-<h2 align="center">            🇰​​​​​🇳​​​​​🇴​​​​​🇼​​​​​🇱​​​​​🇪​​​​​🇩​​​​​🇬​​​​​🇪​​​​​ </h2>
+<h2 align="center">            🇰​​​​​🇳​​​​​🇴​​​​​🇼​​​​​🇱​​​​​🇪​​​​​🇩​​​​​🇬​​​​​🇪​​​​​ </h2>  
  <br>
 <p>
   <div align="center">
