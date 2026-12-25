@@ -12,7 +12,7 @@
 <div>
 <h2 align="center"> 🇦​​​​​🇧​​​​​🇴​​​​​🇺​​​​​🇹​​​​​ 🇲​​​​​🇪​​​​​ </h2>
   <div align="center">
-<img src="https://raw.githubusercontent.com/vpfreshone/vpfreshone/main/212.014-ezgif.com-video-to-gif-converter.gif" align="right">
+<img src="https://raw.githubusercontent.com/vpfreshone/vpfreshone/main/212.014-ezgif.com-video-to-gif-converter.gif" align="right" width="250">
   </div>
 <li>
  <b>Name:</b> vpfreshone</li>
