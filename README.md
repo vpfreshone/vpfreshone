@@ -4,10 +4,9 @@
 <br>
 <div align="center">
 <p><a href="https://www.youtube.com/watch?v=acNujJNLO7U"> 🄼🄾🄾🄳 </a><p>
-  
 </div>
     <div align="center">
-<img src="https://raw.githubusercontent.com/vpfreshone/vpfreshone/main/212.03-ezgif.com-video-to-gif-converter.gif" width="200"> 
+<img src="https://raw.githubusercontent.com/vpfreshone/vpfreshone/main/212.03-ezgif.com-video-to-gif-converter.gif" width="500"> 
       </div>
 <div>
 <h2 align="center"> 🇦​​​​​🇧​​​​​🇴​​​​​🇺​​​​​🇹​​​​​ 🇲​​​​​🇪​​​​​ </h2>
