@@ -7,7 +7,7 @@
   
 </div>
     <div align="center">
-<img src="https://raw.githubusercontent.com/vpfreshone/vpfreshone/main/212.03-ezgif.com-video-to-gif-converter.gif"> 
+<img src="https://raw.githubusercontent.com/vpfreshone/vpfreshone/main/212.03-ezgif.com-video-to-gif-converter.gif" width="100%"> 
       </div>
 <div>
 <h2 align="center"> 🇦​​​​​🇧​​​​​🇴​​​​​🇺​​​​​🇹​​​​​ 🇲​​​​​🇪​​​​​ </h2>
