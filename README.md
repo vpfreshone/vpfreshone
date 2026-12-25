@@ -31,7 +31,7 @@
  <br>
 <p>
   <div align="center">
-<img src="" align="right">
+
   </div>
 </div>
 <div>
